@@ -114,17 +114,17 @@
     </header>
 
     <nav class="main-tabs" role="tablist" aria-label="주요 메뉴">
-      <button class="main-tab is-active" id="tab-calc" type="button" role="tab" aria-selected="true" aria-controls="panel-calc" data-tab="calc">
-        <span aria-hidden="true">🧮</span> 급여(알바) 계산기 <span class="tab-count">4</span>
-      </button>
-      <button class="main-tab" id="tab-items" type="button" role="tab" aria-selected="false" aria-controls="panel-items" data-tab="items">
+      <button class="main-tab is-active" id="tab-items" type="button" role="tab" aria-selected="true" aria-controls="panel-items" data-tab="items">
         <span aria-hidden="true">🛍️</span> 추천 꿀템 <span class="tab-count">6</span>
+      </button>
+      <button class="main-tab" id="tab-calc" type="button" role="tab" aria-selected="false" aria-controls="panel-calc" data-tab="calc">
+        <span aria-hidden="true">🧮</span> 급여(알바) 계산기 <span class="tab-count">4</span>
       </button>
     </nav>
 
     <main>
       <!-- ============ TAB 1: 노동법 계산기 ============ -->
-      <section id="panel-calc" class="panel" role="tabpanel" aria-labelledby="tab-calc" data-panel="calc">
+      <section id="panel-calc" class="panel" role="tabpanel" aria-labelledby="tab-calc" data-panel="calc" hidden>
         <div class="hero">
           <h1>퇴직금·수당, <br class="only-xs">내 돈 얼마인지 <span>3초 확인</span></h1>
           <p class="hero-sub">2026년 근로기준법·고용보험 기준 · <strong>최저시급 10,320원</strong> 반영</p>
@@ -425,7 +425,7 @@
       </section>
 
       <!-- ============ TAB 2: 추천 꿀템 ============ -->
-      <section id="panel-items" class="panel" role="tabpanel" aria-labelledby="tab-items" data-panel="items" hidden>
+      <section id="panel-items" class="panel" role="tabpanel" aria-labelledby="tab-items" data-panel="items">
         <div class="hero hero--items">
           <h1>자취살림 <span>득템 모음</span></h1>
           <p class="hero-sub">자취 3년차가 진짜 쓴 것만 골랐어요 · 가격은 2026.12.21 기준</p>
