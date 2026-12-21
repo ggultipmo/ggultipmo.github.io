@@ -16,7 +16,7 @@
 │   ├── favicon.png         # 파비콘 64px
 │   ├── apple-touch-icon.png
 │   ├── og-cover.png        # Open Graph / 트위터 카드 이미지 1200×630
-│   └── item1.jpg ~ item6.jpg  # 추천템 썸네일 (인스타 카드뉴스 일러스트 크롭)
+│   └── item1.jpg ~ item6.jpg  # 추천템 썸네일 (쿠팡 상품 실사 사진)
 └── screenshot_1_calculator.png / screenshot_2_items.png  # 모바일 뷰포트 검증 캡처
 ```
 
