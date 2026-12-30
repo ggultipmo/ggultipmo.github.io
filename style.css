@@ -215,8 +215,8 @@ button, input, summary { font-family: inherit; }
 /* ---------- Calculator selector ---------- */
 .calc-nav {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 7px;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
   margin-bottom: 10px;
 }
 
@@ -232,11 +232,34 @@ button, input, summary { font-family: inherit; }
   border-radius: 16px;
   background: var(--surface);
   color: var(--ink-2);
-  font-size: 12.5px;
+  font-size: 11.5px;
   font-weight: 700;
-  letter-spacing: -0.35px;
+  letter-spacing: -0.4px;
   cursor: pointer;
   transition: border-color .15s ease, background .15s ease, transform .1s ease;
+}
+
+/* ---------- 2027 변경 안내 배너 ---------- */
+.year-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin: 0 0 10px;
+  padding: 10px 13px;
+  border: 1px solid var(--amber-line);
+  border-radius: 16px;
+  background: var(--amber-tint);
+  font-size: 11.5px;
+  line-height: 1.42;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+
+.year-banner strong {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+  color: var(--amber-dark);
 }
 
 .calc-nav-btn:active { transform: scale(.97); }
