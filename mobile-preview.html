@@ -10,6 +10,17 @@
 </style>
 </head>
 <body>
-<iframe id="pv" src="/?v=m1"></iframe>
+<iframe id="pv" src="/?v=m2"></iframe>
+<script>
+  var fr = document.getElementById('pv');
+  fr.addEventListener('load', function () {
+    try {
+      var d = fr.contentDocument;
+      var st = d.createElement('style');
+      st.textContent = 'html{scrollbar-width:none;-ms-overflow-style:none}html::-webkit-scrollbar{display:none}';
+      d.head.appendChild(st);
+    } catch (e) {}
+  });
+</script>
 </body>
 </html>
