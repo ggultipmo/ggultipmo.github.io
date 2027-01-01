@@ -58,7 +58,7 @@ window.SHOP_PRODUCTS = [
     image: 'assets/products/p16_kitchen_towel.png',
     url: 'https://link.coupang.com/a/jWPAt6ykwe',
     tags: ['키친타월', '키친타올', '주방타월', '주방타올', '종이타월', '종이행주', '천연펄프', '2겹', '150매', '대용량', '코멧', '주방', '살림', '주방용품'],
-    note: '150매 × 8롤 · 주방용품 베스트 1위',
+    note: '150매×8롤 · 주방용품 베스트 1위',
     updated: '2027-01-01'
   },
   {
@@ -118,7 +118,7 @@ window.SHOP_PRODUCTS = [
     image: 'assets/products/p19_disposable_scrubber.jpg',
     url: 'https://link.coupang.com/a/jWPF7tRpam',
     tags: ['수세미', '일회용수세미', '뽑아쓰는수세미', '세제수세미', '설거지', '설거지용', '행주', '위생', '일회용', '탐사', '주방', '살림'],
-    note: '뽑아쓰는 일회용 · 40매 × 2팩(80매)',
+    note: '뽑아쓰는 일회용 · 40매×2팩',
     updated: '2027-01-01'
   },
   {
@@ -222,7 +222,7 @@ window.SHOP_PRODUCTS = [
     image: 'assets/products/p24_filter_shower.jpg',
     url: 'https://link.coupang.com/a/jWPQqIoNJ6',
     tags: ['샤워기', '필터샤워기', '샤워기필터', '수압상승', '물때', '염소제거', '녹물', '욕실', '코멧', '생활', '살림'],
-    note: '본품 + 필터 2개입 · 생활용품 베스트 27위',
+    note: '본품+필터 2개입 · 생활용품 27위',
     updated: '2027-01-01'
   },
   {
@@ -238,7 +238,7 @@ window.SHOP_PRODUCTS = [
     image: 'assets/products/p25_aa_battery.jpg',
     url: 'https://link.coupang.com/a/jWPSA7R08q',
     tags: ['건전지', 'AA건전지', 'AA', '에너자이저', '맥스', '알카라인', '대용량', '40알', '장난감', '도어락', '리모컨', '생활', '살림'],
-    note: '총 40알(8개입×5팩) · 생활용품 베스트 6위',
+    note: '총 40알 · 생활용품 베스트 6위',
     updated: '2027-01-01'
   },
 
