@@ -15,7 +15,7 @@ assets/
   avatar.png          # 네잎클로버전구 로고 (downloads/yt-pfp/option2-bulb-green-clover-v3.png)
   favicon.png / apple-touch-icon.png
   og-cover.png        # Open Graph / 트위터 카드 1200×630
-  products/           # 실제 상품 사진 26종 + 전자책 표지 (모두 로컬 호스팅)
+  products/           # 실제 상품 사진 35종 + 전자책 표지 (모두 로컬 호스팅)
 robots.txt / sitemap.xml / .nojekyll
 ```
 
@@ -26,13 +26,13 @@ robots.txt / sitemap.xml / .nojekyll
 
 | 아이콘 | 키 | 내용 |
 |---|---|---|
-| 🔥 BEST | `best` | `featured: true` 상품만 (현재 16종) |
-| 🍳 주방 | `kitchen` | 키친타월 · 종이호일 · 조리도구 · 위생장갑 등 7종 |
+| 🔥 BEST | `best` | `featured: true` 상품만 (현재 25종) |
+| 🍳 주방 | `kitchen` | 키친타월 · 종이호일 · 조리도구 · 위생장갑 + 테팔 프라이팬(네이버) 등 8종 |
 | 🧹 청소 | `cleaning` | 매직블럭 · 테이프 클리너 · 배수구 거름망 3종 |
-| 🏠 생활 | `living` | 르에단 아치 실내 슬리퍼(네이버) · 이염방지 세탁시트 · 필터 샤워기 · 건전지 4종 |
+| 🏠 생활 | `living` | 르에단 슬리퍼(네이버) · 세탁시트 · 필터 샤워기 · 건전지 + 네이버 7종(허리보호대 · 독서대 · 요가매트 · 핫팩 · 손난로 보조배터리 2종 · 고체 탈취제) 11종 |
 | 💄 뷰티 | `beauty` | 썸·호감 첫인상템 3종 |
 | 🚗 차량 | `car` | 타이어 관리 3종 |
-| 🐾 반려 | `pet` | 강아지 간식 3종 + 고양이 간식 3종 |
+| 🐾 반려 | `pet` | 강아지 간식 3종 + 고양이 간식 3종 + 마이펫닥터 사료(네이버) 7종 |
 | 📄 전자책 | `ebook` | PDF 1호 《2027 가계부·고정비·청년혜택 실전 체크리스트》 5,900원 → `https://litt.ly/cloverbulb` |
 
 검색바 아래 **인기 검색어 칩**(키친타월 · 에어프라이어 종이호일 · 이염방지 · 필터 샤워기 · 테이프 클리너 · 매직블럭)을 누르면 바로 검색됩니다.
@@ -68,7 +68,7 @@ robots.txt / sitemap.xml / .nojekyll
 
 - 2026-12-29: 강아지 간식 3종 · 고양이 간식 3종 · 타이어 관리 3종 (`work/리틀리-쿠파스-링크/links_20261229.md`)
 - 2026-12-30: 썸·호감 첫인상템 3종 (`work/리틀리-쿠파스-링크/links_20261230.md`)
-- 2027-01-01: 주방 조리도구 3종 (`work/리틀리-쿠파스-링크/links_20270101.md`), 주방·청소·생활 10종 (`work/리틀리-쿠파스-링크/links_20270101_expand.md`), 네이버 쇼핑 커넥트 1호 르에단 아치 실내 슬리퍼 (`https://naver.me/GAruU3eV`, 스크린샷 `attachments/2027-01-01/3050-65a188e345684135b511e5c5c34108d2.jpg`)
+- 2027-01-01: 주방 조리도구 3종 (`work/리틀리-쿠파스-링크/links_20270101.md`), 주방·청소·생활 10종 (`work/리틀리-쿠파스-링크/links_20270101_expand.md`), 네이버 쇼핑 커넥트 1호 르에단 아치 실내 슬리퍼 (`https://naver.me/GAruU3eV`, 스크린샷 `attachments/2027-01-01/3050-65a188e345684135b511e5c5c34108d2.jpg`), 네이버 쇼핑 커넥트 9종 (`https://naver.me/5If8BaAc` · `FP84Kk38` · `GJZ2t4lH` · `FhuWxSd9` · `xF4iF5Ej` · `xRgexJw8` · `GzdykSUr` · `GfrlH7XQ` · `FvTp2de1`, 각 링크 1회 열어 상품명·가격·리뷰·대표사진 확인)
 - 가격·재고: 2027-01-01 `timing.im` 상품 페이지 + `rankingbox.kr` 쿠팡 베스트(주방용품·생활용품) 1월 1일 기준
 - 상품 사진 12종: 2027-01-01 `https://litt.ly/cloverbulb` 공개 페이지에 실제 표시되는 이미지
 - 전자책 표지: `work/디지털상품/PDF-01-2027-생활돈관리-체크리스트/thumb_kmong.png`
