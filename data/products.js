@@ -229,7 +229,7 @@ window.SHOP_PRODUCTS = [
   /* ---------- 살림 · 주방 (2027-01-01 확인) ---------- */
   {
     id: 'spatula-lilive-silicone-set',
-    title: 'lilive 실리콘 조리도구 4종세트 (뒤집개·국자·주걱·요리스푼)',
+    title: 'lilive 실리콘 조리도구 4종세트',
     category: 'living',
     featured: true,
     platform: 'coupang',
@@ -240,7 +240,7 @@ window.SHOP_PRODUCTS = [
     image: 'assets/products/p13_silicone_spatula.jpg',
     url: 'https://link.coupang.com/a/jWNhFQbZIa',
     tags: ['실리콘', '주걱', '뒤집개', '국자', '스파츌라', '조리도구', '조리도구세트', '키친툴', '프라이팬', '코팅팬', '주방', '살림', 'lilive'],
-    note: '실리콘 4종 · 손잡이 구멍으로 걸이 보관',
+    note: '뒤집개·국자·주걱·요리스푼 4종 · 걸이 구멍',
     updated: '2027-01-01'
   },
   {
