@@ -8,7 +8,7 @@
    필드
    - id         : 고유 문자열 (영문·숫자·하이픈)
    - title      : 상품명 (카드에 2줄까지 표시)
-   - category   : 'car' | 'beauty' | 'pet' | 'living' | 'ebook'
+   - category   : 'kitchen' | 'cleaning' | 'living' | 'beauty' | 'car' | 'pet' | 'ebook'
    - featured   : true면 BEST 탭에 노출
    - platform   : 'coupang' | 'naver' | 'kakao' | 'pdf'
    - badge      : 사진 위에 붙는 짧은 배지 (예: '쿠팡', 'PDF 전자책')
@@ -22,15 +22,20 @@
    - note       : (선택) 카드 하단 한 줄 안내
    - fit        : (선택) 'contain'이면 사진을 잘라내지 않고 전체 표시
    - updated    : 가격 확인일 'YYYY-MM-DD'
+
+   BEST 탭 순서는 app.js의 BEST_ORDER
+   (kitchen → cleaning → living → beauty → pet → car) 로 정해집니다.
    ============================================================ */
 
 window.SHOP_CATEGORIES = [
-  { key: 'best',   label: 'BEST',   emoji: '🔥', tint: '#fff1e6', title: 'BEST 인기 꿀템' },
-  { key: 'car',    label: '차량',   emoji: '🚗', tint: '#eaf3ff', title: '차량 · 타이어 관리' },
-  { key: 'beauty', label: '뷰티',   emoji: '💄', tint: '#ffeef4', title: '뷰티 · 썸·호감 첫인상템' },
-  { key: 'pet',    label: '반려',   emoji: '🐾', tint: '#fff5dc', title: '반려 · 강아지·고양이 간식' },
-  { key: 'living', label: '살림',   emoji: '🍳', tint: '#e9f9ef', title: '살림' },
-  { key: 'ebook',  label: '전자책', emoji: '📄', tint: '#eef1f7', title: '전자책 · 직접 만든 PDF' }
+  { key: 'best',     label: 'BEST',  emoji: '🔥', tint: '#fff1e6', title: 'BEST 인기 꿀템' },
+  { key: 'kitchen',  label: '주방',  emoji: '🍳', tint: '#fff3e0', title: '주방 · 살림 인기템' },
+  { key: 'cleaning', label: '청소',  emoji: '🧹', tint: '#e6f4fd', title: '청소 · 세척 인기템' },
+  { key: 'living',   label: '생활',  emoji: '🏠', tint: '#e9f9ef', title: '생활 · 리빙 인기템' },
+  { key: 'beauty',   label: '뷰티',  emoji: '💄', tint: '#ffeef4', title: '뷰티 · 썸·호감 첫인상템' },
+  { key: 'car',      label: '차량',  emoji: '🚗', tint: '#edf0f7', title: '차량 · 타이어 관리' },
+  { key: 'pet',      label: '반려',  emoji: '🐾', tint: '#fff5dc', title: '반려 · 강아지·고양이 간식' },
+  { key: 'ebook',    label: '전자책', emoji: '📄', tint: '#eef1f7', title: '전자책 · 직접 만든 PDF' }
 ];
 
 window.SHOP_PLATFORMS = {
@@ -41,51 +46,200 @@ window.SHOP_PLATFORMS = {
 };
 
 window.SHOP_PRODUCTS = [
-  /* ---------- 차량 · 타이어 관리 (2026-12-29 확인) ---------- */
+  /* ---------- 주방 (2027-01-01 확인) ---------- */
   {
-    id: 'tire-cleaner-bullsone',
-    title: '불스원 퍼펙션 휠&타이어 크리너 600ml',
-    category: 'car',
+    id: 'towel-comet-clean-150',
+    title: '코멧 깨끗한 천연펄프 2겹 키친타월 150매',
+    category: 'kitchen',
     featured: true,
     platform: 'coupang',
     badge: '쿠팡',
-    priceLabel: '약 5,250원',
-    wasPrice: '7,500원',
-    discount: '30%',
-    image: 'assets/products/p09_wheel_cleaner.jpg',
-    url: 'https://link.coupang.com/a/jR63mxtYDA',
-    tags: ['타이어', '타이어크리너', '휠', '휠크리너', '세정제', '크리너', '불스원', '차량', '자동차', '셀프세차'],
-    updated: '2026-12-29'
+    priceLabel: '약 6,990원',
+    image: 'assets/products/p16_kitchen_towel.png',
+    url: 'https://link.coupang.com/a/jWPAt6ykwe',
+    tags: ['키친타월', '키친타올', '주방타월', '주방타올', '종이타월', '종이행주', '천연펄프', '2겹', '150매', '대용량', '코멧', '주방', '살림', '주방용품'],
+    note: '150매 × 8롤 · 주방용품 베스트 1위',
+    updated: '2027-01-01'
   },
   {
-    id: 'tire-inflator-aurinex',
-    title: '아우리넥스 휴대용 타이어 공기압 주입기',
-    category: 'car',
+    id: 'airfryer-liner-comet',
+    title: '코멧 에어프라이어 종이호일 대형 23cm 150매',
+    category: 'kitchen',
     featured: true,
     platform: 'coupang',
     badge: '쿠팡',
-    priceLabel: '약 21,900원',
-    wasPrice: '57,900원',
-    discount: '62%',
-    image: 'assets/products/p08_tire_inflator.jpg',
-    url: 'https://link.coupang.com/a/jR6ZR3VPiu',
-    tags: ['타이어', '공기압', '주입기', '에어펌프', '펑크', '휴대용', '아우리넥스', '차량', '자동차', '셀프정비'],
-    updated: '2026-12-29'
+    priceLabel: '약 6,990원',
+    image: 'assets/products/p17_airfryer_liner.jpg',
+    url: 'https://link.coupang.com/a/jWPCe4MggK',
+    tags: ['에어프라이어', '에어프라이어용', '종이호일', '호일', '유산지', '원형', '23cm', '150매', '대용량', '코멧', '주방', '살림', '설거지'],
+    note: '원형 접시형 150매 · 리뷰 6,300+',
+    updated: '2027-01-01'
   },
   {
-    id: 'tire-dressing-hwaring',
-    title: '훠링 고광택 타이어 광택제 650ml',
-    category: 'car',
+    id: 'spatula-lilive-silicone-set',
+    title: 'lilive 실리콘 조리도구 4종세트',
+    category: 'kitchen',
     featured: true,
     platform: 'coupang',
     badge: '쿠팡',
-    priceLabel: '약 8,130원',
-    wasPrice: '8,750원',
-    discount: '7%',
-    image: 'assets/products/p07_tire_dressing.jpg',
-    url: 'https://link.coupang.com/a/jR6YdGHrJQ',
-    tags: ['타이어', '타이어광택', '광택제', '드레싱', '코팅', '훠링', '차량', '자동차'],
-    updated: '2026-12-29'
+    priceLabel: '약 8,720원',
+    wasPrice: '9,531원',
+    discount: '9%',
+    image: 'assets/products/p13_silicone_spatula.jpg',
+    url: 'https://link.coupang.com/a/jWNhFQbZIa',
+    tags: ['실리콘', '주걱', '뒤집개', '국자', '스파츌라', '조리도구', '조리도구세트', '키친툴', '프라이팬', '코팅팬', '주방', '살림', 'lilive'],
+    note: '뒤집개·국자·주걱·요리스푼 4종 · 걸이 구멍',
+    updated: '2027-01-01'
+  },
+  {
+    id: 'hooks-comet-s-hook',
+    title: '코멧 다용도 고정형 S자 고리 12개',
+    category: 'kitchen',
+    featured: true,
+    platform: 'coupang',
+    badge: '쿠팡',
+    priceLabel: '약 2,220원',
+    wasPrice: '2,363원',
+    discount: '6%',
+    image: 'assets/products/p14_kitchen_hooks.jpg',
+    url: 'https://link.coupang.com/a/jWNjpZVKyi',
+    tags: ['S자고리', 'S자 고리', 'S고리', '후크', '고리', '주방후크', '프라이팬걸이', '걸이', '정리', '수납', '코멧', '주방', '살림'],
+    note: '12개 · 1개당 약 185원',
+    updated: '2027-01-01'
+  },
+  {
+    id: 'scrubber-tamsa-disposable',
+    title: '탐사 뽑아쓰는 일회용 세제 수세미 40매×2팩',
+    category: 'kitchen',
+    featured: true,
+    platform: 'coupang',
+    badge: '쿠팡',
+    priceLabel: '약 7,310원',
+    image: 'assets/products/p19_disposable_scrubber.jpg',
+    url: 'https://link.coupang.com/a/jWPF7tRpam',
+    tags: ['수세미', '일회용수세미', '뽑아쓰는수세미', '세제수세미', '설거지', '설거지용', '행주', '위생', '일회용', '탐사', '주방', '살림'],
+    note: '뽑아쓰는 일회용 · 40매 × 2팩(80매)',
+    updated: '2027-01-01'
+  },
+  {
+    id: 'gloves-comet-food',
+    title: '코멧 손이 편한 위생장갑 500개입',
+    category: 'kitchen',
+    featured: false,
+    platform: 'coupang',
+    badge: '쿠팡',
+    priceLabel: '약 5,280원',
+    image: 'assets/products/p18_food_gloves.jpg',
+    url: 'https://link.coupang.com/a/jWPD7kvggC',
+    tags: ['위생장갑', '비닐장갑', '음식용장갑', '일회용장갑', '주방장갑', '김장', '500매', '500개입', '코멧', '주방', '살림'],
+    note: '500매 · 주방용품 베스트 2위',
+    updated: '2027-01-01'
+  },
+  {
+    id: 'spoonrest-easy-sili',
+    title: '이지실리 실리콘 조리도구 국자 받침대',
+    category: 'kitchen',
+    featured: false,
+    platform: 'coupang',
+    badge: '쿠팡',
+    priceLabel: '약 4,000원',
+    image: 'assets/products/p15_spoon_rest.jpg',
+    url: 'https://link.coupang.com/a/jWNlMFRYDA',
+    tags: ['국자받침대', '주걱받침대', '받침대', '스푼레스트', '실리콘', '조리도구', '거치대', '주방', '프라이팬', '살림', '이지실리'],
+    note: '조리대 위 국자·주걱·뚜껑 받침',
+    updated: '2027-01-01'
+  },
+
+  /* ---------- 청소 (2027-01-01 확인) ---------- */
+  {
+    id: 'magic-block-clean',
+    title: '깔끔한 매직블럭 주방·욕실 청소 스펀지',
+    category: 'cleaning',
+    featured: true,
+    platform: 'coupang',
+    badge: '쿠팡',
+    priceLabel: '약 5,740원',
+    wasPrice: '7,460원',
+    discount: '23%',
+    image: 'assets/products/p20_magic_block.jpg',
+    url: 'https://link.coupang.com/a/jWPHIou2oe',
+    tags: ['매직블럭', '청소스펀지', '멜라민', '지우개', '찌든때', '주방청소', '욕실청소', '싱크대', '스펀지', '청소', '살림'],
+    note: '물만 묻혀 찌든때 제거 · 23% 할인',
+    updated: '2027-01-01'
+  },
+  {
+    id: 'tape-cleaner-comet-set',
+    title: '코멧 사선컷팅 테이프 클리너 3단 핸들 + 리필 7개',
+    category: 'cleaning',
+    featured: true,
+    platform: 'coupang',
+    badge: '쿠팡',
+    priceLabel: '약 11,990원',
+    image: 'assets/products/p21_tape_cleaner.png',
+    url: 'https://link.coupang.com/a/jWPJyjcD9g',
+    tags: ['테이프클리너', '돌돌이', '먼지제거', '먼지클리너', '침대청소', '옷먼지', '소파청소', '사선컷팅', '리필', '3단', '코멧', '청소', '살림'],
+    note: '3단 핸들 + 거치대 + 리필 7개 세트',
+    updated: '2027-01-01'
+  },
+  {
+    id: 'drain-strainer-comet',
+    title: '코멧 싱크대 배수구 거름망 500매',
+    category: 'cleaning',
+    featured: false,
+    platform: 'coupang',
+    badge: '쿠팡',
+    priceLabel: '약 5,990원',
+    image: 'assets/products/p22_drain_strainer.jpg',
+    url: 'https://link.coupang.com/a/jWPWusFp8u',
+    tags: ['배수구', '배수구거름망', '싱크대거름망', '음식물거름망', '배수구망', '주방청소', '싱크대', '500매', '코멧', '청소', '살림'],
+    note: '500매 · 주방용품 베스트 28위',
+    updated: '2027-01-01'
+  },
+
+  /* ---------- 생활 (2027-01-01 확인) ---------- */
+  {
+    id: 'laundry-sheet-comet',
+    title: '코멧 홈 이염방지 세탁시트 200매',
+    category: 'living',
+    featured: true,
+    platform: 'coupang',
+    badge: '쿠팡',
+    priceLabel: '약 8,990원',
+    image: 'assets/products/p23_laundry_sheet.jpg',
+    url: 'https://link.coupang.com/a/jWPOCWy55o',
+    tags: ['이염방지', '이염방지시트', '이염방지세탁시트', '세탁시트', '빨래', '세탁', '물빠짐', '색깔옷', '흰옷', '드럼세탁기', '통돌이', '200매', '코멧', '생활', '살림'],
+    note: '200매 · 생활용품 베스트 33위',
+    updated: '2027-01-01'
+  },
+  {
+    id: 'shower-filter-comet',
+    title: '코멧 홈 파워수압 필터 샤워기 + 필터 2개',
+    category: 'living',
+    featured: true,
+    platform: 'coupang',
+    badge: '쿠팡',
+    priceLabel: '약 6,290원',
+    image: 'assets/products/p24_filter_shower.jpg',
+    url: 'https://link.coupang.com/a/jWPQqIoNJ6',
+    tags: ['샤워기', '필터샤워기', '샤워기필터', '수압상승', '물때', '염소제거', '녹물', '욕실', '코멧', '생활', '살림'],
+    note: '본품 + 필터 2개입 · 생활용품 베스트 27위',
+    updated: '2027-01-01'
+  },
+  {
+    id: 'battery-energizer-aa',
+    title: '에너자이저 맥스 AA 건전지 8개입 × 5팩',
+    category: 'living',
+    featured: false,
+    platform: 'coupang',
+    badge: '쿠팡',
+    priceLabel: '약 21,960원',
+    wasPrice: '29,687원',
+    discount: '26%',
+    image: 'assets/products/p25_aa_battery.jpg',
+    url: 'https://link.coupang.com/a/jWPSA7R08q',
+    tags: ['건전지', 'AA건전지', 'AA', '에너자이저', '맥스', '알카라인', '대용량', '40알', '장난감', '도어락', '리모컨', '생활', '살림'],
+    note: '총 40알(8개입×5팩) · 생활용품 베스트 6위',
+    updated: '2027-01-01'
   },
 
   /* ---------- 뷰티 · 썸·호감 첫인상템 (2026-12-30 확인) ---------- */
@@ -131,6 +285,53 @@ window.SHOP_PRODUCTS = [
     url: 'https://link.coupang.com/a/jTJ6NZCdwW',
     tags: ['책', '말투', '대화법', '심리', '인간관계', '썸', '호감', '첫인상', '자기계발', '베스트셀러'],
     updated: '2026-12-30'
+  },
+
+  /* ---------- 차량 · 타이어 관리 (2026-12-29 확인) ---------- */
+  {
+    id: 'tire-cleaner-bullsone',
+    title: '불스원 퍼펙션 휠&타이어 크리너 600ml',
+    category: 'car',
+    featured: true,
+    platform: 'coupang',
+    badge: '쿠팡',
+    priceLabel: '약 5,250원',
+    wasPrice: '7,500원',
+    discount: '30%',
+    image: 'assets/products/p09_wheel_cleaner.jpg',
+    url: 'https://link.coupang.com/a/jR63mxtYDA',
+    tags: ['타이어', '타이어크리너', '휠', '휠크리너', '세정제', '크리너', '불스원', '차량', '자동차', '셀프세차'],
+    updated: '2026-12-29'
+  },
+  {
+    id: 'tire-inflator-aurinex',
+    title: '아우리넥스 휴대용 타이어 공기압 주입기',
+    category: 'car',
+    featured: true,
+    platform: 'coupang',
+    badge: '쿠팡',
+    priceLabel: '약 21,900원',
+    wasPrice: '57,900원',
+    discount: '62%',
+    image: 'assets/products/p08_tire_inflator.jpg',
+    url: 'https://link.coupang.com/a/jR6ZR3VPiu',
+    tags: ['타이어', '공기압', '주입기', '에어펌프', '펑크', '휴대용', '아우리넥스', '차량', '자동차', '셀프정비'],
+    updated: '2026-12-29'
+  },
+  {
+    id: 'tire-dressing-hwaring',
+    title: '훠링 고광택 타이어 광택제 650ml',
+    category: 'car',
+    featured: true,
+    platform: 'coupang',
+    badge: '쿠팡',
+    priceLabel: '약 8,130원',
+    wasPrice: '8,750원',
+    discount: '7%',
+    image: 'assets/products/p07_tire_dressing.jpg',
+    url: 'https://link.coupang.com/a/jR6YdGHrJQ',
+    tags: ['타이어', '타이어광택', '광택제', '드레싱', '코팅', '훠링', '차량', '자동차'],
+    updated: '2026-12-29'
   },
 
   /* ---------- 반려 · 강아지 간식 (2026-12-29 확인) ---------- */
@@ -224,54 +425,6 @@ window.SHOP_PRODUCTS = [
     url: 'https://link.coupang.com/a/jR6KxIGgBE',
     tags: ['고양이', '고양이간식', '간식', '그리니즈', '구강', '치석', '참치', '덴탈', '반려묘'],
     updated: '2026-12-29'
-  },
-
-  /* ---------- 살림 · 주방 (2027-01-01 확인) ---------- */
-  {
-    id: 'spatula-lilive-silicone-set',
-    title: 'lilive 실리콘 조리도구 4종세트',
-    category: 'living',
-    featured: true,
-    platform: 'coupang',
-    badge: '쿠팡',
-    priceLabel: '약 8,720원',
-    wasPrice: '9,531원',
-    discount: '9%',
-    image: 'assets/products/p13_silicone_spatula.jpg',
-    url: 'https://link.coupang.com/a/jWNhFQbZIa',
-    tags: ['실리콘', '주걱', '뒤집개', '국자', '스파츌라', '조리도구', '조리도구세트', '키친툴', '프라이팬', '코팅팬', '주방', '살림', 'lilive'],
-    note: '뒤집개·국자·주걱·요리스푼 4종 · 걸이 구멍',
-    updated: '2027-01-01'
-  },
-  {
-    id: 'hooks-comet-s-hook',
-    title: '코멧 다용도 고정형 S자 고리 12개',
-    category: 'living',
-    featured: false,
-    platform: 'coupang',
-    badge: '쿠팡',
-    priceLabel: '약 2,220원',
-    wasPrice: '2,363원',
-    discount: '6%',
-    image: 'assets/products/p14_kitchen_hooks.jpg',
-    url: 'https://link.coupang.com/a/jWNjpZVKyi',
-    tags: ['S자고리', 'S자 고리', 'S고리', '후크', '고리', '주방후크', '프라이팬걸이', '걸이', '정리', '수납', '코멧', '주방', '살림'],
-    note: '12개 · 1개당 약 185원',
-    updated: '2027-01-01'
-  },
-  {
-    id: 'spoonrest-easy-sili',
-    title: '이지실리 실리콘 조리도구 국자 받침대',
-    category: 'living',
-    featured: false,
-    platform: 'coupang',
-    badge: '쿠팡',
-    priceLabel: '약 4,000원',
-    image: 'assets/products/p15_spoon_rest.jpg',
-    url: 'https://link.coupang.com/a/jWNlMFRYDA',
-    tags: ['국자받침대', '주걱받침대', '받침대', '스푼레스트', '실리콘', '조리도구', '거치대', '주방', '프라이팬', '살림', '이지실리'],
-    note: '조리대 위 국자·주걱·뚜껑 받침',
-    updated: '2027-01-01'
   },
 
   /* ---------- 전자책 (직접 만든 PDF) ---------- */

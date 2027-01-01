@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>네잎클로버전구 | 영상 속 꿀템·살림템 한눈에 보기</title>
-  <meta name="description" content="꿀팁모·네잎클로버전구 유튜브와 틱톡에서 소개한 영상 속 꿀템을 카테고리별로 한눈에 모아보세요. 타이어 관리, 썸·호감 첫인상템, 강아지·고양이 간식, 2027 생활돈 전자책까지. 검색으로 바로 찾고 쿠팡에서 확인할 수 있습니다.">
+  <title>네잎클로버전구 | 주방·청소·생활 꿀템·살림템 한눈에 보기</title>
+  <meta name="description" content="주방·청소·생활 살림템부터 뷰티, 반려 간식, 차량 용품까지 영상에서 소개한 꿀템을 카테고리별로 한눈에 모아보세요. 키친타월, 에어프라이어 종이호일, 이염방지 세탁시트, 필터 샤워기까지 검색으로 바로 찾고 쿠팡에서 확인할 수 있습니다.">
   <meta name="author" content="네잎클로버전구">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#ffffff">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="네잎클로버전구">
   <meta property="og:locale" content="ko_KR">
-  <meta property="og:title" content="네잎클로버전구 | 영상 속 꿀템·살림템 한눈에 보기">
+  <meta property="og:title" content="네잎클로버전구 | 주방·청소·생활 꿀템·살림템 한눈에 보기">
   <meta property="og:description" content="꿀템과 살림템을 검색과 아이콘 한 번으로 바로 찾아보세요.">
   <meta property="og:url" content="https://ggultipmo.github.io/">
   <meta property="og:image" content="https://ggultipmo.github.io/assets/og-cover.png?v=3">
@@ -24,7 +24,7 @@
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="네잎클로버전구 | 영상 속 꿀템·살림템 한눈에 보기">
+  <meta name="twitter:title" content="네잎클로버전구 | 주방·청소·생활 꿀템·살림템 한눈에 보기">
   <meta name="twitter:description" content="꿀템과 살림템을 검색과 아이콘 한 번으로 바로 찾아보세요.">
   <meta name="twitter:image" content="https://ggultipmo.github.io/assets/og-cover.png?v=3">
 
@@ -69,7 +69,7 @@
         type="search"
         inputmode="search"
         enterkeyhint="search"
-        placeholder="영상 속 상품명 검색 (예: 타이어, 간식, 핸드크림)"
+        placeholder="상품명 검색 (예: 키친타월, 종이호일, 이염방지)"
         aria-label="상품 검색"
         aria-controls="grid"
       >
@@ -85,6 +85,18 @@
     <div class="cat-row" id="catRow" role="tablist"></div>
   </nav>
 
+  <div class="quick-wrap">
+    <div class="quick" id="quickChips" aria-label="빠른 검색어">
+      <span class="quick-title" aria-hidden="true">인기 검색</span>
+      <button type="button" class="chip" data-q="키친타월">키친타월</button>
+      <button type="button" class="chip" data-q="에어프라이어 종이호일">에어프라이어 종이호일</button>
+      <button type="button" class="chip" data-q="이염방지">이염방지</button>
+      <button type="button" class="chip" data-q="필터 샤워기">필터 샤워기</button>
+      <button type="button" class="chip" data-q="테이프 클리너">테이프 클리너</button>
+      <button type="button" class="chip" data-q="매직블럭">매직블럭</button>
+    </div>
+  </div>
+
   <main class="main">
     <div class="section-head">
       <h2 id="sectionTitle">BEST 인기 꿀템</h2>
@@ -93,13 +105,6 @@
     <p class="price-note" id="priceNote">가격은 시점에 따라 변동될 수 있어요</p>
 
     <div id="grid" class="grid" aria-live="polite"></div>
-
-    <section id="comingSoon" class="coming-soon" hidden>
-      <div class="coming-emoji" aria-hidden="true">🍳</div>
-      <h3>살림템, 오늘부터 올라옵니다</h3>
-      <p>주방 · 청소 · 정리 아이템이 준비되는 대로<br>이 칸에 하나씩 올라와요.</p>
-      <a class="coming-link" href="https://www.youtube.com/@ggultipmo" target="_blank" rel="noopener noreferrer">유튜브에서 먼저 보기 →</a>
-    </section>
 
     <section id="emptyState" class="empty-state" hidden>
       <div class="coming-emoji" aria-hidden="true">🔍</div>

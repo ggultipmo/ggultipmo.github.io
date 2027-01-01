@@ -11,6 +11,9 @@
 
   var state = { cat: 'best', q: '' };
 
+  /* BEST 탭 노출 순서: 살림(주방→청소→생활)을 차량·뷰티보다 위로 */
+  var BEST_ORDER = ['kitchen', 'cleaning', 'living', 'beauty', 'pet', 'car', 'ebook'];
+
   var elCatRow = document.getElementById('catRow');
   var elInput = document.getElementById('searchInput');
   var elClear = document.getElementById('clearBtn');
@@ -19,9 +22,9 @@
   var elCount = document.getElementById('sectionCount');
   var elNote = document.getElementById('priceNote');
   var elGrid = document.getElementById('grid');
-  var elComing = document.getElementById('comingSoon');
   var elEmpty = document.getElementById('emptyState');
   var elEmptyTitle = document.getElementById('emptyTitle');
+  var elQuick = document.getElementById('quickChips');
 
   /* ---------- 유틸 ---------- */
   function norm(s) {
@@ -52,6 +55,18 @@
     if (key === 'best') return isFeatured(p);
     return p.category === key;
   }
+  function bestRank(p) {
+    var i = BEST_ORDER.indexOf(p.category);
+    return i === -1 ? BEST_ORDER.length : i;
+  }
+  /* BEST 탭: kitchen → cleaning → living → beauty → pet → car, 같은 카테고리 안은 배열 순서 유지 */
+  function sortBest(list) {
+    return list.slice().sort(function (a, b) {
+      var dr = bestRank(a) - bestRank(b);
+      if (dr !== 0) return dr;
+      return PRODUCTS.indexOf(a) - PRODUCTS.indexOf(b);
+    });
+  }
 
   /* ---------- 카테고리 아이콘 줄 ---------- */
   function buildCats() {
@@ -79,9 +94,22 @@
       btn.appendChild(label);
       btn.addEventListener('click', function () {
         selectCategory(c.key);
+        centerCat(btn);
       });
       elCatRow.appendChild(btn);
     });
+  }
+
+  /* 누른 아이콘이 가로 스크롤 줄 가운데로 오게 (세로 스크롤은 건드리지 않음) */
+  function centerCat(btn) {
+    if (!elCatRow || !elCatRow.scrollTo) return;
+    var rowRect = elCatRow.getBoundingClientRect();
+    var btnRect = btn.getBoundingClientRect();
+    var target = elCatRow.scrollLeft + (btnRect.left - rowRect.left) - (elCatRow.clientWidth - btnRect.width) / 2;
+    if (target < 0) target = 0;
+    var max = elCatRow.scrollWidth - elCatRow.clientWidth;
+    if (target > max) target = max;
+    elCatRow.scrollTo({ left: target, behavior: 'smooth' });
   }
 
   function syncCats() {
@@ -181,7 +209,6 @@
   function render() {
     syncCats();
     elGrid.innerHTML = '';
-    elComing.hidden = true;
     elEmpty.hidden = true;
 
     var q = state.q;
@@ -196,6 +223,7 @@
     } else {
       var cat = catOf(state.cat) || { key: 'best', title: 'BEST 인기 꿀템' };
       list = PRODUCTS.filter(function (p) { return inCategory(p, cat.key); });
+      if (cat.key === 'best') list = sortBest(list);
       title = cat.title || cat.label;
     }
 
@@ -212,10 +240,6 @@
 
     elNote.hidden = true;
 
-    if (!q && state.cat === 'living') {
-      elComing.hidden = false;
-      return;
-    }
     if (q) {
       elEmptyTitle.textContent = '‘' + q + '’에 맞는 상품이 없어요';
     } else {
@@ -247,6 +271,17 @@
     onSearchInput();
     elInput.focus();
   });
+
+  /* 빠른 검색어 칩 */
+  if (elQuick) {
+    elQuick.addEventListener('click', function (e) {
+      var btn = e.target.closest ? e.target.closest('.chip') : null;
+      if (!btn) return;
+      elInput.value = btn.getAttribute('data-q') || '';
+      onSearchInput();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
 
   /* ---------- 시작 ---------- */
   buildCats();
