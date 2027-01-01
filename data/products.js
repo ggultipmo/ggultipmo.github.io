@@ -226,7 +226,53 @@ window.SHOP_PRODUCTS = [
     updated: '2026-12-29'
   },
 
-  /* ---------- 살림 (아직 상품 없음 — category: 'living'으로 추가하면 바로 노출) ---------- */
+  /* ---------- 살림 · 주방 (2027-01-01 확인) ---------- */
+  {
+    id: 'spatula-lilive-silicone-set',
+    title: 'lilive 실리콘 조리도구 4종세트 (뒤집개·국자·주걱·요리스푼)',
+    category: 'living',
+    featured: true,
+    platform: 'coupang',
+    badge: '쿠팡',
+    priceLabel: '약 8,720원',
+    wasPrice: '9,531원',
+    discount: '9%',
+    image: 'assets/products/p13_silicone_spatula.jpg',
+    url: 'https://link.coupang.com/a/jWNhFQbZIa',
+    tags: ['실리콘', '주걱', '뒤집개', '국자', '스파츌라', '조리도구', '조리도구세트', '키친툴', '프라이팬', '코팅팬', '주방', '살림', 'lilive'],
+    note: '실리콘 4종 · 손잡이 구멍으로 걸이 보관',
+    updated: '2027-01-01'
+  },
+  {
+    id: 'hooks-comet-s-hook',
+    title: '코멧 다용도 고정형 S자 고리 12개',
+    category: 'living',
+    featured: false,
+    platform: 'coupang',
+    badge: '쿠팡',
+    priceLabel: '약 2,220원',
+    wasPrice: '2,363원',
+    discount: '6%',
+    image: 'assets/products/p14_kitchen_hooks.jpg',
+    url: 'https://link.coupang.com/a/jWNjpZVKyi',
+    tags: ['S자고리', 'S자 고리', 'S고리', '후크', '고리', '주방후크', '프라이팬걸이', '걸이', '정리', '수납', '코멧', '주방', '살림'],
+    note: '12개 · 1개당 약 185원',
+    updated: '2027-01-01'
+  },
+  {
+    id: 'spoonrest-easy-sili',
+    title: '이지실리 실리콘 조리도구 국자 받침대',
+    category: 'living',
+    featured: false,
+    platform: 'coupang',
+    badge: '쿠팡',
+    priceLabel: '약 4,000원',
+    image: 'assets/products/p15_spoon_rest.jpg',
+    url: 'https://link.coupang.com/a/jWNlMFRYDA',
+    tags: ['국자받침대', '주걱받침대', '받침대', '스푼레스트', '실리콘', '조리도구', '거치대', '주방', '프라이팬', '살림', '이지실리'],
+    note: '조리대 위 국자·주걱·뚜껑 받침',
+    updated: '2027-01-01'
+  },
 
   /* ---------- 전자책 (직접 만든 PDF) ---------- */
   {
