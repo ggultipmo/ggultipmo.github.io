@@ -9,11 +9,12 @@
 </style>
 </head>
 <body>
-<iframe id="pv" src="/?v=naverbatch2"></iframe>
+<iframe id="pv"></iframe>
 <script>
   (function () {
     var pv = document.getElementById('pv');
     var q = new URLSearchParams(location.search);
+    pv.src = '/?v=' + Date.now();
     pv.addEventListener('load', function () {
       try {
         var d = this.contentDocument, w = this.contentWindow;
