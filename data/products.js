@@ -343,7 +343,7 @@ window.SHOP_PRODUCTS = [
   },
   {
     id: 'handwarmer-kakao-chun',
-    title: '카카오프렌즈 손난로 보조배터리 5000mAh 춘식이',
+    title: '카카오프렌즈 손난로 보조배터리 춘식이',
     category: 'living',
     featured: true,
     platform: 'naver',
@@ -354,12 +354,12 @@ window.SHOP_PRODUCTS = [
     image: 'assets/products/naver-handwarmer-chun.jpg',
     url: 'https://naver.me/GJZ2t4lH',
     tags: ['손난로', '보조배터리', '카카오프렌즈', '춘식이', '충전식손난로', '5000mAh', '3단계온열', 'USB-C', '겨울', '선물', '생활'],
-    note: '★ 4.85 · 리뷰 3,950 · 노란 후드 춘식이',
+    note: '★ 4.85 · 리뷰 3,950 · 노란 후드 · 5000mAh',
     updated: '2027-01-01'
   },
   {
     id: 'handwarmer-kakao-rion',
-    title: '카카오프렌즈 손난로 보조배터리 5000mAh 라이언',
+    title: '카카오프렌즈 손난로 보조배터리 라이언',
     category: 'living',
     featured: true,
     platform: 'naver',
@@ -370,7 +370,7 @@ window.SHOP_PRODUCTS = [
     image: 'assets/products/naver-handwarmer-rion.jpg',
     url: 'https://naver.me/xF4iF5Ej',
     tags: ['손난로', '보조배터리', '카카오프렌즈', '라이언', '충전식손난로', '5000mAh', '3단계온열', 'USB-C', '겨울', '선물', '생활'],
-    note: '★ 4.85 · 리뷰 3,950 · 네이비 패딩 라이언',
+    note: '★ 4.85 · 리뷰 3,950 · 네이비 패딩 · 5000mAh',
     updated: '2027-01-01'
   },
   {
