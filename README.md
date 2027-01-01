@@ -15,21 +15,21 @@ assets/
   avatar.png          # 네잎클로버전구 로고 (downloads/yt-pfp/option2-bulb-green-clover-v3.png)
   favicon.png / apple-touch-icon.png
   og-cover.png        # Open Graph / 트위터 카드 1200×630
-  products/           # 실제 상품 사진 25종 + 전자책 표지 (모두 로컬 호스팅)
+  products/           # 실제 상품 사진 26종 + 전자책 표지 (모두 로컬 호스팅)
 robots.txt / sitemap.xml / .nojekyll
 ```
 
 ## 카테고리
 
 아이콘 8개가 모바일에서 **가로 스크롤 한 줄**로 놓여 있고, BEST 탭은
-`주방 → 청소 → 생활 → 뷰티 → 반려 → 차량` 순으로 노출됩니다(`app.js`의 `BEST_ORDER`).
+`bestOrder`(지정 상품) → `주방 → 청소 → 생활 → 뷰티 → 반려 → 차량` 순으로 노출됩니다(`app.js`의 `BEST_ORDER`).
 
 | 아이콘 | 키 | 내용 |
 |---|---|---|
-| 🔥 BEST | `best` | `featured: true` 상품만 (현재 15종) |
+| 🔥 BEST | `best` | `featured: true` 상품만 (현재 16종) |
 | 🍳 주방 | `kitchen` | 키친타월 · 종이호일 · 조리도구 · 위생장갑 등 7종 |
 | 🧹 청소 | `cleaning` | 매직블럭 · 테이프 클리너 · 배수구 거름망 3종 |
-| 🏠 생활 | `living` | 이염방지 세탁시트 · 필터 샤워기 · 건전지 3종 |
+| 🏠 생활 | `living` | 르에단 아치 실내 슬리퍼(네이버) · 이염방지 세탁시트 · 필터 샤워기 · 건전지 4종 |
 | 💄 뷰티 | `beauty` | 썸·호감 첫인상템 3종 |
 | 🚗 차량 | `car` | 타이어 관리 3종 |
 | 🐾 반려 | `pet` | 강아지 간식 3종 + 고양이 간식 3종 |
@@ -47,6 +47,7 @@ robots.txt / sitemap.xml / .nojekyll
   title: '불스원 퍼펙션 휠&타이어 크리너 600ml',
   category: 'car',              // 'kitchen' | 'cleaning' | 'living' | 'beauty' | 'car' | 'pet' | 'ebook'
   featured: true,               // true면 BEST 탭에 노출
+  bestOrder: 1,                 // (선택) 숫자가 작을수록 BEST 맨 앞에 노출
   platform: 'coupang',          // 'coupang' | 'naver' | 'kakao' | 'pdf'
   badge: '쿠팡',                // '로켓배송'은 상품 페이지에서 직접 확인된 경우에만
   priceLabel: '약 5,250원',
@@ -61,18 +62,19 @@ robots.txt / sitemap.xml / .nojekyll
 
 - 검색은 **제목 · 카테고리 · 태그 · 플랫폼(쿠팡/네이버/카카오) · 배지**를 대상으로 즉시 필터링합니다.
 - 상품 사진은 외부 핫링크 대신 `assets/products/`에 내려받아 로컬 호스팅합니다(깨진 이미지 방지).
-- 상품 링크는 `target="_blank" rel="sponsored noopener noreferrer"`로 열립니다(쿠팡 상품).
+- 상품 링크는 `target="_blank" rel="sponsored noopener noreferrer"`로 열립니다(쿠팡·네이버 상품).
 
 ## 가격·링크 출처
 
 - 2026-12-29: 강아지 간식 3종 · 고양이 간식 3종 · 타이어 관리 3종 (`work/리틀리-쿠파스-링크/links_20261229.md`)
 - 2026-12-30: 썸·호감 첫인상템 3종 (`work/리틀리-쿠파스-링크/links_20261230.md`)
-- 2027-01-01: 주방 조리도구 3종 (`work/리틀리-쿠파스-링크/links_20270101.md`), 주방·청소·생활 10종 (`work/리틀리-쿠파스-링크/links_20270101_expand.md`)
+- 2027-01-01: 주방 조리도구 3종 (`work/리틀리-쿠파스-링크/links_20270101.md`), 주방·청소·생활 10종 (`work/리틀리-쿠파스-링크/links_20270101_expand.md`), 네이버 쇼핑 커넥트 1호 르에단 아치 실내 슬리퍼 (`https://naver.me/GAruU3eV`, 스크린샷 `attachments/2027-01-01/3050-65a188e345684135b511e5c5c34108d2.jpg`)
 - 가격·재고: 2027-01-01 `timing.im` 상품 페이지 + `rankingbox.kr` 쿠팡 베스트(주방용품·생활용품) 1월 1일 기준
 - 상품 사진 12종: 2027-01-01 `https://litt.ly/cloverbulb` 공개 페이지에 실제 표시되는 이미지
 - 전자책 표지: `work/디지털상품/PDF-01-2027-생활돈관리-체크리스트/thumb_kmong.png`
 
 ## 고지
 
-이 사이트는 쿠팡 파트너스 등 제휴 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+이 사이트의 쿠팡 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+네이버 링크는 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.
 표시 가격은 참고용이며 구매 시점에 따라 변동될 수 있습니다.

@@ -10,6 +10,7 @@
    - title      : 상품명 (카드에 2줄까지 표시)
    - category   : 'kitchen' | 'cleaning' | 'living' | 'beauty' | 'car' | 'pet' | 'ebook'
    - featured   : true면 BEST 탭에 노출
+   - bestOrder  : (선택) 숫자가 작을수록 BEST 탭 맨 앞에 노출 (없으면 카테고리 순서대로)
    - platform   : 'coupang' | 'naver' | 'kakao' | 'pdf'
    - badge      : 사진 위에 붙는 짧은 배지 (예: '쿠팡', 'PDF 전자책')
                   ※ '로켓배송'은 상품 페이지에서 직접 확인된 경우에만 쓸 것
@@ -197,6 +198,23 @@ window.SHOP_PRODUCTS = [
   },
 
   /* ---------- 생활 (2027-01-01 확인) ---------- */
+  {
+    id: 'slipper-ledan-arch',
+    title: '르에단 아치 실내 슬리퍼 거실 실내화',
+    category: 'living',
+    featured: true,
+    bestOrder: 1,
+    platform: 'naver',
+    badge: '네이버',
+    priceLabel: '약 7,600원',
+    wasPrice: '9,900원',
+    discount: '23%',
+    image: 'assets/products/naver-arch-slipper.jpg',
+    url: 'https://naver.me/GAruU3eV',
+    tags: ['슬리퍼', '실내슬리퍼', '실내화', '거실화', '아치슬리퍼', '아치', '르에단', '족저근막염', '사무실슬리퍼', '사무실', '실내용', '발편한슬리퍼', '생활', '리빙'],
+    note: '★ 4.83 · 리뷰 500 · 족저근막염·사무실',
+    updated: '2027-01-01'
+  },
   {
     id: 'laundry-sheet-comet',
     title: '코멧 홈 이염방지 세탁시트 200매',

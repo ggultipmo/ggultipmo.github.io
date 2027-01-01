@@ -346,6 +346,7 @@ button { font: inherit; color: inherit; }
   border-radius: 50%;
   background: var(--coupang);
 }
+.badge--naver { background: var(--green); color: #fff; box-shadow: 0 1px 4px rgba(3, 199, 90, .35); }
 .badge--pdf { background: var(--green); color: #fff; box-shadow: 0 1px 4px rgba(3, 199, 90, .35); }
 
 .card-body {

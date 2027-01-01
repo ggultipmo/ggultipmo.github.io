@@ -59,9 +59,12 @@
     var i = BEST_ORDER.indexOf(p.category);
     return i === -1 ? BEST_ORDER.length : i;
   }
-  /* BEST 탭: kitchen → cleaning → living → beauty → pet → car, 같은 카테고리 안은 배열 순서 유지 */
+  /* BEST 탭: bestOrder(작을수록 먼저) → kitchen → cleaning → living → beauty → pet → car, 같은 카테고리 안은 배열 순서 유지 */
   function sortBest(list) {
     return list.slice().sort(function (a, b) {
+      var ao = typeof a.bestOrder === 'number' ? a.bestOrder : Infinity;
+      var bo = typeof b.bestOrder === 'number' ? b.bestOrder : Infinity;
+      if (ao !== bo) return ao < bo ? -1 : 1;
       var dr = bestRank(a) - bestRank(b);
       if (dr !== 0) return dr;
       return PRODUCTS.indexOf(a) - PRODUCTS.indexOf(b);
@@ -135,7 +138,7 @@
     a.className = 'card card--' + p.platform;
     a.href = p.url;
     a.target = '_blank';
-    a.rel = (p.platform === 'coupang' ? 'sponsored ' : '') + 'noopener noreferrer';
+    a.rel = (p.platform === 'coupang' || p.platform === 'naver' ? 'sponsored ' : '') + 'noopener noreferrer';
     a.setAttribute('data-id', p.id);
     a.setAttribute('aria-label', p.title + ', ' + p.priceLabel + ' (' + (PLATFORMS[p.platform] || '') + '에서 보기)');
 
