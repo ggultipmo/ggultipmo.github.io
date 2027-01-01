@@ -58,7 +58,7 @@ window.SHOP_PRODUCTS = [
     image: 'assets/products/p16_kitchen_towel.png',
     url: 'https://link.coupang.com/a/jWPAt6ykwe',
     tags: ['키친타월', '키친타올', '주방타월', '주방타올', '종이타월', '종이행주', '천연펄프', '2겹', '150매', '대용량', '코멧', '주방', '살림', '주방용품'],
-    note: '150매×8롤 · 주방용품 베스트 1위',
+    note: '150매×8롤 · 주방용품 1위',
     updated: '2027-01-01'
   },
   {
