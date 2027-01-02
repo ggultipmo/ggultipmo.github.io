@@ -245,6 +245,58 @@ window.SHOP_PRODUCTS = [
     updated: '2027-01-02'
   },
 
+  {
+    id: 'sleepsocks-sockpiens-4p',
+    title: '삭피엔스 헤비볼륨 무압박 롱 수면양말 4켤레',
+    category: 'living',
+    featured: true,
+    bestOrder: 1,
+    platform: 'naver',
+    badge: '네이버',
+    priceLabel: '약 12,900원',
+    wasPrice: '24,900원',
+    discount: '48%',
+    image: 'assets/products/naver-sleepsocks-sockpiens.jpg',
+    url: 'https://naver.me/GArfO0iW',
+    tags: ['수면양말', '수면 양말', '무압박수면양말', '무압박', '롱수면양말', '장목양말', '헤비볼륨', '양털양말', '임산부양말', '수족냉증', '방한양말', '삭피엔스', '4켤레', '국산', '겨울양말', '생활', '리빙'],
+    note: '★ 4.82 · 리뷰 1,262 · 국산 · 무료배송',
+    updated: '2027-01-02'
+  },
+  {
+    id: 'bootsocks-dailymoment',
+    title: '데일리모먼 무압박 양털 부츠 수면양말',
+    category: 'living',
+    featured: true,
+    bestOrder: 1,
+    platform: 'naver',
+    badge: '네이버',
+    priceLabel: '약 4,500원',
+    wasPrice: '7,000원',
+    discount: '35%',
+    image: 'assets/products/naver-bootsocks-dailymoment.jpg',
+    url: 'https://naver.me/GqfyIDoq',
+    tags: ['수면양말', '수면 양말', '부츠수면양말', '양털양말', '무압박수면양말', '무압박', '수족냉증', '임산부양말', '방한양말', '미끄럼방지', '롱수면양말', '데일리모먼', '겨울양말', '생활', '리빙'],
+    note: '★ 4.78 · 리뷰 310 · 부츠형 · 배송비 3,000원',
+    updated: '2027-01-02'
+  },
+  {
+    id: 'footwarmer-allforhome-baby',
+    title: '올포홈 아기 풋워머 양털 수면 발토시',
+    category: 'living',
+    featured: true,
+    bestOrder: 1,
+    platform: 'naver',
+    badge: '네이버',
+    priceLabel: '약 14,900원',
+    wasPrice: '21,800원',
+    discount: '31%',
+    image: 'assets/products/naver-footwarmer-allforhome.jpg',
+    url: 'https://naver.me/5UVqHvzA',
+    tags: ['아기풋워머', '풋워머', '아기양말', '유아양말', '신생아양말', '발토시', '발워머', '수면양말', '겨울양말', '아기겨울', '올포홈', '국산', '스트링', '생활', '리빙'],
+    note: '★ 4.92 · 리뷰 5,179 · 아기·유아 · 배송비 3,000원',
+    updated: '2027-01-02'
+  },
+
   /* ---------- 생활 (2027-01-01 확인) ---------- */
   {
     id: 'slipper-ledan-arch',
@@ -419,6 +471,54 @@ window.SHOP_PRODUCTS = [
     tags: ['탈취제', '고체탈취제', '방향제', '화장실탈취제', '냄새제거', '실내탈취', '옷장', '신발장', '피톤치드', '피에브', '에어워셔', '250g', '생활'],
     note: '★ 4.72 · 리뷰 46,599 · 화장실·옷장용',
     updated: '2027-01-01'
+  },
+
+  /* ---------- 뷰티 · 겨울 보습 크림 (2027-01-02 확인) ---------- */
+  {
+    id: 'madecacream-centellian24',
+    title: '동국제약 센텔리안24 더 마데카크림 세트',
+    category: 'beauty',
+    featured: true,
+    platform: 'naver',
+    badge: '네이버',
+    priceLabel: '약 62,900원',
+    image: 'assets/products/naver-madecacream-centellian.jpg',
+    url: 'https://naver.me/Grg2dfXj',
+    tags: ['마데카크림', '더마데카크림', '센텔리안24', '동국제약', '보습크림', '주름개선', '병풀크림', '시카', '수분크림', '기초화장품', '크림세트', '겨울보습', '뷰티', '스킨케어'],
+    note: '★ 4.87 · 리뷰 2.2만 · 45ml×6+15ml×4 · 무료배송',
+    updated: '2027-01-02'
+  },
+  {
+    id: 'cream-innisfree-greentea-80',
+    title: '이니스프리 그린티 씨드 수분크림 80ml 2개',
+    category: 'beauty',
+    featured: true,
+    platform: 'naver',
+    badge: '네이버',
+    priceLabel: '약 50,920원',
+    wasPrice: '76,000원',
+    discount: '33%',
+    image: 'assets/products/naver-cream-innisfree.jpg',
+    url: 'https://naver.me/FiPmMTLW',
+    tags: ['이니스프리', '그린티', '수분크림', '보습크림', '그린티씨드', '히알루론산', '속건조', '겨울크림', '기초화장품', '80ml', '2개', '더블구성', '뷰티', '스킨케어'],
+    note: '★ 4.86 · 리뷰 42,401 · 80ml×2 · 무료배송',
+    updated: '2027-01-02'
+  },
+  {
+    id: 'cream-purek-panthenol-80',
+    title: '퓨어케이 D판테놀 10% 시카 리페어 크림 80ml',
+    category: 'beauty',
+    featured: true,
+    platform: 'naver',
+    badge: '네이버',
+    priceLabel: '약 19,900원',
+    wasPrice: '29,900원',
+    discount: '33%',
+    image: 'assets/products/naver-cream-purek.jpg',
+    url: 'https://naver.me/GWWCVR08',
+    tags: ['퓨어케이', '판테놀크림', 'D판테놀', '시카크림', '리페어크림', '피부장벽', '홍조', '진정크림', '보습크림', '트러블', '80ml', '뷰티', '스킨케어'],
+    note: '★ 4.77 · 리뷰 3,153 · 무료배송',
+    updated: '2027-01-02'
   },
 
   /* ---------- 뷰티 · 겨울 발 보습 (2027-01-02 확인) ---------- */
