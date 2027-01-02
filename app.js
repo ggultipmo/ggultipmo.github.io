@@ -9,6 +9,21 @@
   var CATEGORIES = window.SHOP_CATEGORIES || [];
   var PLATFORMS = window.SHOP_PLATFORMS || {};
 
+  /* 카드 사진 아래쪽 혜택 배지 — 한 카드에 최대 2개 */
+  var PERKS = {
+    sale:   { label: '할인중!', cls: 'sale' },
+    free:   { label: '무료배송', cls: 'free' },
+    rocket: { label: '로켓배송', cls: 'rocket' },
+    point:  { label: '적립가능', cls: 'point' }
+  };
+  function perkEntries(p) {
+    var out = [];
+    (p.perks || []).forEach(function (k) {
+      if (PERKS[k] && out.length < 2) out.push(PERKS[k]);
+    });
+    return out;
+  }
+
   var state = { cat: 'best', q: '' };
 
   /* BEST 탭 노출 순서: 살림(주방→청소→생활)을 차량·뷰티보다 위로 */
@@ -47,6 +62,7 @@
       (p.tags || []).join(' '),
       PLATFORMS[p.platform] || '',
       p.badge || '',
+      perkEntries(p).map(function (x) { return x.label; }).join(' '),
       p.note || ''
     ].join(' '));
   }
@@ -140,7 +156,9 @@
     a.target = '_blank';
     a.rel = (p.platform === 'coupang' || p.platform === 'naver' ? 'sponsored ' : '') + 'noopener noreferrer';
     a.setAttribute('data-id', p.id);
-    a.setAttribute('aria-label', p.title + ', ' + p.priceLabel + ' (' + (PLATFORMS[p.platform] || '') + '에서 보기)');
+    var perks = perkEntries(p);
+    var perkLabels = perks.map(function (x) { return x.label; }).join(', ');
+    a.setAttribute('aria-label', p.title + ', ' + p.priceLabel + ' (' + (PLATFORMS[p.platform] || '') + '에서 보기' + (perkLabels ? ' · ' + perkLabels : '') + ')');
 
     var thumb = document.createElement('div');
     thumb.className = 'thumb' + (p.fit === 'contain' ? ' thumb--contain' : '');
@@ -160,6 +178,17 @@
       badge.className = 'badge badge--' + p.platform;
       badge.textContent = badgeText;
       thumb.appendChild(badge);
+    }
+    if (perks.length) {
+      var perkRow = document.createElement('span');
+      perkRow.className = 'perks';
+      perks.forEach(function (x) {
+        var perk = document.createElement('span');
+        perk.className = 'perk perk--' + x.cls;
+        perk.textContent = x.label;
+        perkRow.appendChild(perk);
+      });
+      thumb.appendChild(perkRow);
     }
     a.appendChild(thumb);
 
