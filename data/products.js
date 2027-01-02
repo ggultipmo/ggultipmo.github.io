@@ -214,6 +214,37 @@ window.SHOP_PRODUCTS = [
     updated: '2027-01-01'
   },
 
+  /* ---------- 생활 · 수면양말 (2027-01-02 확인) ---------- */
+  {
+    id: 'sleepsocks-ezihaim-4p',
+    title: '이지하임 4켤레 무압박 수면양말 세트',
+    category: 'living',
+    featured: true,
+    bestOrder: 1,
+    platform: 'coupang',
+    badge: '쿠팡',
+    priceLabel: '약 7,900원',
+    image: 'assets/products/p26_sleep_socks_ezhaim.png',
+    url: 'https://link.coupang.com/a/jYogoOwY0q',
+    tags: ['수면양말', '수면 양말', '무압박', '무압박수면양말', '양말', '겨울양말', '보온양말', '털양말', '털빠짐없는', '남녀공용', '이지하임', '4켤레', '4P', '세트', '발목', '겨울', '생활', '리빙'],
+    note: '패션잡화 베스트 2위 · 4켤레 세트 · TOP10',
+    updated: '2027-01-02'
+  },
+  {
+    id: 'sleepsocks-yang-4p',
+    title: '양과말 털빠짐없는 무압박 수면양말 4P',
+    category: 'living',
+    featured: true,
+    platform: 'coupang',
+    badge: '쿠팡',
+    priceLabel: '약 7,800원',
+    image: 'assets/products/p27_sleep_socks_yang.png',
+    url: 'https://link.coupang.com/a/jYoiK5G0iW',
+    tags: ['수면양말', '수면 양말', '무압박', '무압박수면양말', '양말', '겨울양말', '보온양말', '털양말', '털빠짐없는', '양과말', '4P', '4켤레', '세트', '발목', '겨울', '생활', '리빙'],
+    note: '★ 4.5 · 리뷰 343 · 패션잡화 베스트 10위',
+    updated: '2027-01-02'
+  },
+
   /* ---------- 생활 (2027-01-01 확인) ---------- */
   {
     id: 'slipper-ledan-arch',
@@ -388,6 +419,22 @@ window.SHOP_PRODUCTS = [
     tags: ['탈취제', '고체탈취제', '방향제', '화장실탈취제', '냄새제거', '실내탈취', '옷장', '신발장', '피톤치드', '피에브', '에어워셔', '250g', '생활'],
     note: '★ 4.72 · 리뷰 46,599 · 화장실·옷장용',
     updated: '2027-01-01'
+  },
+
+  /* ---------- 뷰티 · 겨울 발 보습 (2027-01-02 확인) ---------- */
+  {
+    id: 'footcream-gowunbal-110g',
+    title: '고운발 명품 크림 110g',
+    category: 'beauty',
+    featured: true,
+    platform: 'coupang',
+    badge: '쿠팡',
+    priceLabel: '약 5,490원',
+    image: 'assets/products/p28_foot_cream_gowunbal.jpg',
+    url: 'https://link.coupang.com/a/jYokFIBnCC',
+    tags: ['고운발', '명품고운발', '풋크림', '발크림', '발 보습', '발보습', '보습크림', '발뒤꿈치', '뒤꿈치', '각질', '크림', '웰빙헬스', '발관리', '면양말', '겨울', '뷰티', '생활'],
+    note: '★ 5.0 · 리뷰 3.1만 · 뷰티 베스트 3위',
+    updated: '2027-01-02'
   },
 
   /* ---------- 뷰티 · 썸·호감 첫인상템 (2026-12-30 확인) ---------- */
