@@ -494,6 +494,64 @@ window.SHOP_PRODUCTS = [
     updated: '2027-01-01'
   },
 
+  /* ---------- 뷰티 · 새치 염색 (2027-01-02 확인) ---------- */
+  {
+    id: 'haircolor-lien-blackmo-12',
+    title: '리엔 흑모비책 프로폴리스 크림 염색제 12회분',
+    category: 'beauty',
+    featured: true,
+    bestOrder: -1,
+    platform: 'coupang',
+    badge: '쿠팡',
+    perks: ['sale', 'free'],
+    priceLabel: '약 15,210원',
+    wasPrice: '18,900원',
+    discount: '19%',
+    image: 'assets/products/p31_lien_blackmo_12.jpg',
+    url: 'https://link.coupang.com/a/jY5d2ZRE2C',
+    tags: ['리엔', '흑모비책', '프로폴리스', '크림염색', '크림염색제', '새치염색', '새치', '염색약', '염색제', '흑갈색', '12회분', '헤어', '뷰티'],
+    note: '리뷰 20,428 · 흑갈색 1개 · 와우쿠폰할인가',
+    updated: '2027-01-02'
+  },
+
+  /* ---------- 뷰티 · 씨드비 물 염색 (2027-01-02 확인) ---------- */
+  {
+    id: 'haircolor-seedbee-water-3',
+    title: '씨드비 프리미엄 물 염색제 3회분',
+    category: 'beauty',
+    featured: true,
+    bestOrder: 0,
+    platform: 'coupang',
+    badge: '쿠팡',
+    perks: ['sale', 'rocket'],
+    priceLabel: '약 14,450원',
+    wasPrice: '28,000원',
+    discount: '48%',
+    image: 'assets/products/p29_seedbee_water_3.jpg',
+    url: 'https://link.coupang.com/a/jY43zrT1l6',
+    tags: ['물염색', '물 염색', '물염색약', '씨드비', '씨드비물염색', '새치염색', '새치커버', '셀프염색', '염색약', '염색제', '내추럴블랙', '3회분', '3회', '헤어', '뷰티'],
+    note: '리뷰 16,095 · 내추럴블랙 1개 · 와우쿠폰할인가',
+    updated: '2027-01-02'
+  },
+  {
+    id: 'haircolor-seedbee-season2-4',
+    title: '씨드비 프리미엄 시즌2 물 염색 4회분',
+    category: 'beauty',
+    featured: true,
+    bestOrder: 0,
+    platform: 'coupang',
+    badge: '쿠팡',
+    perks: ['sale', 'rocket'],
+    priceLabel: '약 10,820원',
+    wasPrice: '20,000원',
+    discount: '45%',
+    image: 'assets/products/p30_seedbee_water_season2.jpg',
+    url: 'https://link.coupang.com/a/jY45z40zFA',
+    tags: ['물염색', '물 염색', '물염색약', '씨드비', '씨드비물염색', '시즌2', '새치염색', '새치커버', '셀프염색', '염색약', '염색제', '내추럴블랙', '4회분', '4p', '헤어', '뷰티'],
+    note: '리뷰 64,281 · 내추럴블랙 1개 · 10g당 10,820원',
+    updated: '2027-01-02'
+  },
+
   /* ---------- 뷰티 · 겨울 보습 크림 (2027-01-02 확인) ---------- */
   {
     id: 'madecacream-centellian24',
